@@ -1,0 +1,10 @@
+build/
+.dart_tool/
+.idea/
+.vscode/
+*.iml
+__pycache__/
+*.pyc
+backend/disease_model.h5
+backend/serviceAccountKey.json
+backend/serviceAccountKey.json
